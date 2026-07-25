@@ -1,0 +1,15 @@
+# Target build directory
+target/
+
+# Log files
+logs/
+*.log
+
+# Temporary and export files
+exports/
+*.tmp
+*.lck
+
+# IDE / OS specific scratch
+.DS_Store
+Thumbs.db
