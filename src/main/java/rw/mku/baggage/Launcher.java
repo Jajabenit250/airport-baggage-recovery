@@ -4,6 +4,7 @@ import rw.mku.baggage.application.ApplicationContext;
 import rw.mku.baggage.infrastructure.config.AppConfig;
 import rw.mku.baggage.net.server.ScannerServer;
 import rw.mku.baggage.ui.swing.DesktopApp;
+import rw.mku.baggage.web.WebDashboardServer;
 
 import java.util.Locale;
 import java.util.logging.Level;
@@ -15,8 +16,9 @@ import java.util.logging.Logger;
  * <p>Supported modes (via command line argument):</p>
  * <ul>
  *   <li>{@code desktop} (default) — launches the Swing Operations Desktop GUI</li>
+ *   <li>{@code web} — starts the embedded Tomcat Web Supervisor Dashboard (http://localhost:8080)</li>
  *   <li>{@code server} or {@code scanner} — starts the TCP Scanner server listener</li>
- *   <li>{@code all} — starts both the TCP server and the Swing Operations Desktop</li>
+ *   <li>{@code all} — starts TCP Scanner server, Web Dashboard, and Swing Operations Desktop</li>
  *   <li>{@code help} — prints application usage instructions</li>
  * </ul>
  */
@@ -58,10 +60,21 @@ public final class Launcher {
                     System.out.println("Press Ctrl+C to terminate.");
                     Thread.currentThread().join();
                 }
+                case "web" -> {
+                    LOG.info("Starting in WEB DASHBOARD mode...");
+                    WebDashboardServer webServer = new WebDashboardServer(context);
+                    webServer.start();
+                    System.out.println("Supervisor Web Dashboard active at http://localhost:" + webServer.port() + "/");
+                    System.out.println("Press Ctrl+C to terminate.");
+                    Thread.currentThread().join();
+                }
                 case "all" -> {
-                    LOG.info("Starting in ALL mode (TCP Server + Swing Desktop)...");
+                    LOG.info("Starting in ALL mode (TCP Server + Web Dashboard + Swing Desktop)...");
                     ScannerServer server = new ScannerServer(context);
                     server.start();
+                    WebDashboardServer webServer = new WebDashboardServer(context);
+                    webServer.start();
+                    System.out.println("Supervisor Web Dashboard active at http://localhost:" + webServer.port() + "/");
                     DesktopApp.launch(context);
                 }
                 case "desktop" -> {
@@ -92,8 +105,9 @@ public final class Launcher {
             
             Available MODES:
               desktop (default)   Launches the Swing Operations Desktop GUI.
+              web                Starts the embedded Web Supervisor Dashboard (http://localhost:8080).
               server | scanner   Starts the TCP handheld scanner server.
-              all                Starts both the TCP Scanner server & Desktop GUI.
+              all                Starts TCP Server, Web Dashboard & Desktop GUI.
               help               Prints this usage message.
             ===================================================================
             """);

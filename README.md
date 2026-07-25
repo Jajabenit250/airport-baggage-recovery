@@ -48,6 +48,19 @@ A production-grade, layered Java 21 system designed for Kigali International Air
 1. Right-click the project in Project Explorer.
 2. Select **Run As → Run Configurations...**
 3. Under **Java Application**, select **AirportBaggageRecovery** (provided as `AirportBaggageRecovery.launch`).
+4. To start with the Web Version explicitly, use **AirportBaggageRecoveryWeb** (provided as `AirportBaggageRecoveryWeb.launch`).
+
+#### Option C: Web Dashboard Access
+1. Launch the application with `web.enabled=true` (enabled by default).
+2. Embedded Tomcat starts automatically on port `8080` (or configured `web.port`).
+3. Open your browser and navigate to:
+   - **Dashboard**: `http://localhost:8080/dashboard`
+   - **API Cases Summary**: `http://localhost:8080/api/cases`
+   - **Public Baggage Search**: `http://localhost:8080/`
+4. Login credentials:
+   - **Supervisor**: `c.uwase` / `Password123!`
+   - **Agent**: `j.habimana` / `Password123!`
+   - **Admin**: `administrator` / `Admin123!`
 4. Click **Run**.
 
 > **Changing Arguments in Eclipse**: To change launch modes in Eclipse, go to **Run → Run Configurations... → Arguments tab**, and enter `desktop`, `server`, `all`, or `help` under **Program arguments**.
@@ -162,6 +175,9 @@ airport-baggage-recovery/
 
 ## Technical Contacts & Support
 
-- **Author**: Havugimana Benit
+- **Team Members / Authors**:
+  - Havugimana Benit
+  - Nshimiyimana Yves
+  - Jordy Kessy
 - **Course**: MIT9323 Advanced Object-Oriented Programming
 - **Institution**: Mount Kigali University (MKU)

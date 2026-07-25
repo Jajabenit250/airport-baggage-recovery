@@ -62,6 +62,8 @@ public final class DemoDataSeeder {
 
         List<Account> accounts = List.of(
                 new Account("c.uwase", "Claudine Uwase", Role.SUPERVISOR),
+                new Account("y.nshimiyimana", "Nshimiyimana Yves", Role.SUPERVISOR),
+                new Account("j.kessy", "Jordy Kessy", Role.SUPERVISOR),
                 new Account("e.nkurunziza", "Eric Nkurunziza", Role.PASSENGER_SERVICE_AGENT),
                 new Account("d.mukamana", "Diane Mukamana", Role.PASSENGER_SERVICE_AGENT),
                 new Account("j.habimana", "Jean Bosco Habimana", Role.BAGGAGE_HANDLER),
