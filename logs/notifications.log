@@ -1,0 +1,181 @@
+--- email via file-outbox at 2026-07-25T14:36:12.286752Z ---
+to: a***@example.com
+From: baggage-recovery@kgl.example
+Subject: [INFO] Baggage case KGL-2026-000001 opened
+
+We have opened a case for your bag and started tracing it.
+Bag tag: 0 731 402118
+Flight: RW412 (KGL to DXB)
+You will be contacted as soon as the bag is located.
+
+
+Reference this case as KGL-2026-000001 in any correspondence.
+This is an automated message from the baggage recovery service.
+
+--- email via file-outbox at 2026-07-25T14:36:12.328860Z ---
+to: b***@example.com
+From: baggage-recovery@kgl.example
+Subject: [INFO] Baggage case KGL-2026-000002 opened
+
+We have opened a case for your bag and started tracing it.
+Bag tag: 0 571 998043
+Flight: KQ478 (NBO to KGL)
+You will be contacted as soon as the bag is located.
+
+
+Reference this case as KGL-2026-000002 in any correspondence.
+This is an automated message from the baggage recovery service.
+
+--- email via file-outbox at 2026-07-25T14:36:12.355472Z ---
+to: c***@example.com
+From: baggage-recovery@kgl.example
+Subject: [INFO] Baggage case KGL-2026-000003 opened
+
+We have opened a case for your bag and started tracing it.
+Bag tag: 0 839 110477
+Flight: ET806 (ADD to KGL)
+You will be contacted as soon as the bag is located.
+
+
+Reference this case as KGL-2026-000003 in any correspondence.
+This is an automated message from the baggage recovery service.
+
+--- email via file-outbox at 2026-07-25T14:36:12.385927Z ---
+to: c***@example.com
+From: baggage-recovery@kgl.example
+Subject: [INFO] Good news: your bag has been located
+
+Your bag has been found and is being brought to the baggage service desk.
+Case: KGL-2026-000003
+Bag tag: 0 839 110477
+
+
+Reference this case as KGL-2026-000003 in any correspondence.
+This is an automated message from the baggage recovery service.
+
+--- sms via file-outbox at 2026-07-25T14:36:12.386533Z ---
+to: ***455
+KGL-2026-000003: Good news: your bag has been located
+--- email via file-outbox at 2026-07-25T14:36:12.427446Z ---
+to: d***@example.com
+From: baggage-recovery@kgl.example
+Subject: [INFO] Baggage case KGL-2026-000004 opened
+
+We have opened a case for your bag and started tracing it.
+Bag tag: 0 125 770319
+Flight: RW209 (JNB to KGL)
+You will be contacted as soon as the bag is located.
+
+
+Reference this case as KGL-2026-000004 in any correspondence.
+This is an automated message from the baggage recovery service.
+
+--- email via file-outbox at 2026-07-25T14:36:12.449227Z ---
+to: d***@example.com
+From: baggage-recovery@kgl.example
+Subject: [INFO] Good news: your bag has been located
+
+Your bag has been found and is being brought to the baggage service desk.
+Case: KGL-2026-000004
+Bag tag: 0 125 770319
+
+
+Reference this case as KGL-2026-000004 in any correspondence.
+This is an automated message from the baggage recovery service.
+
+--- sms via file-outbox at 2026-07-25T14:36:12.449548Z ---
+to: ***677
+KGL-2026-000004: Good news: your bag has been located
+--- email via file-outbox at 2026-07-25T14:36:12.477562Z ---
+to: d***@example.com
+From: baggage-recovery@kgl.example
+Subject: [INFO] Your bag is ready for collection
+
+Your bag is ready. Bring photo identification and, if you still have it,
+your baggage claim tag stub.
+Case: KGL-2026-000004
+Location: T1-DESK-01
+
+
+Reference this case as KGL-2026-000004 in any correspondence.
+This is an automated message from the baggage recovery service.
+
+--- sms via file-outbox at 2026-07-25T14:36:12.477968Z ---
+to: ***677
+KGL-2026-000004: Your bag is ready for collection
+--- email via file-outbox at 2026-07-25T14:36:12.486998Z ---
+to: e***@example.com
+From: baggage-recovery@kgl.example
+Subject: [INFO] Baggage case KGL-2026-000005 opened
+
+We have opened a case for your bag and started tracing it.
+Bag tag: 0 662 004891
+Flight: QR1373 (DOH to KGL)
+You will be contacted as soon as the bag is located.
+
+
+Reference this case as KGL-2026-000005 in any correspondence.
+This is an automated message from the baggage recovery service.
+
+--- email via file-outbox at 2026-07-25T14:36:12.509811Z ---
+to: e***@example.com
+From: baggage-recovery@kgl.example
+Subject: [INFO] Good news: your bag has been located
+
+Your bag has been found and is being brought to the baggage service desk.
+Case: KGL-2026-000005
+Bag tag: 0 662 004891
+
+
+Reference this case as KGL-2026-000005 in any correspondence.
+This is an automated message from the baggage recovery service.
+
+--- sms via file-outbox at 2026-07-25T14:36:12.510299Z ---
+to: ***877
+KGL-2026-000005: Good news: your bag has been located
+--- email via file-outbox at 2026-07-25T14:36:12.526623Z ---
+to: e***@example.com
+From: baggage-recovery@kgl.example
+Subject: [INFO] Your bag is ready for collection
+
+Your bag is ready. Bring photo identification and, if you still have it,
+your baggage claim tag stub.
+Case: KGL-2026-000005
+Location: T2-STORE-B1
+
+
+Reference this case as KGL-2026-000005 in any correspondence.
+This is an automated message from the baggage recovery service.
+
+--- sms via file-outbox at 2026-07-25T14:36:12.526904Z ---
+to: ***877
+KGL-2026-000005: Your bag is ready for collection
+--- email via file-outbox at 2026-07-25T14:36:12.537656Z ---
+to: e***@example.com
+From: baggage-recovery@kgl.example
+Subject: [INFO] Bag handed over for case KGL-2026-000005
+
+Your bag has been handed over and the case is now closed.
+Keep this reference for any follow-up: KGL-2026-000005
+
+
+Reference this case as KGL-2026-000005 in any correspondence.
+This is an automated message from the baggage recovery service.
+
+--- sms via file-outbox at 2026-07-25T14:36:12.537927Z ---
+to: ***877
+KGL-2026-000005: Bag handed over for case KGL-2026-000005
+--- email via file-outbox at 2026-07-25T14:36:12.547297Z ---
+to: f***@example.com
+From: baggage-recovery@kgl.example
+Subject: [INFO] Baggage case KGL-2026-000006 opened
+
+We have opened a case for your bag and started tracing it.
+Bag tag: 0 940 337265
+Flight: SA178 (CPT to KGL)
+You will be contacted as soon as the bag is located.
+
+
+Reference this case as KGL-2026-000006 in any correspondence.
+This is an automated message from the baggage recovery service.
+
